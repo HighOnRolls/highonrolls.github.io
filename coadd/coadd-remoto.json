@@ -1,0 +1,12 @@
+{
+  "actualizar": false,
+  "catalogo": [],
+  "emitido": 1797245668,
+  "firma": "mOEgvgEN6FzzoeKntW1PsOKlZs76GPYC39LHIWCNoTaxzSeTWR5jNOTPvceHYMdmuS3pLO/dmIyWBIBq4LEIBg==",
+  "notas": "Primera version publica de Coadd.",
+  "relays": [
+    "/ip4/2.29.186.152/tcp/4001/p2p/12D3KooWD5dLnotw5yvVUSNgsBQ6kkDmdcbrudEiiJ3ziE2LBrpW"
+  ],
+  "url": "https://apps.microsoft.com/",
+  "version": "0.1.0"
+}
