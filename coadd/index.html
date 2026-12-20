@@ -17,80 +17,69 @@
 </head>
 <body>
 <h1>Coadd</h1>
-<p><small>Última actualización / Last updated: 2026-12-13</small></p>
-<nav><a href="#es">Español</a><a href="#en">English</a></nav>
-
-<h2 id="es" lang="es">Política de privacidad</h2>
-<p><b>Coadd</b> es un programa para Windows que junta computadoras comunes para correr entre todas un modelo de inteligencia artificial. Lo publica <b>Fastersing</b>.</p>
-
-<h3>Qué datos tiene Coadd y dónde quedan</h3>
+<p>Última actualización / Last updated: 2026-12-20 · Versión / Version 0.2</p>
+<p><a href="#es">Español</a> · <a href="#en">English</a> · <a href="normas.html">Normas / Rules</a></p>
+<h2 id="es">Política de privacidad</h2>
+<p>Publica: <strong>Fastersing</strong> · Contacto: coadd.fastersing@gmail.com</p>
+<p><strong>Coadd</strong> es un programa para Windows que junta computadoras comunes para correr entre todas un modelo de IA que no entra en una sola. Podés usar redes privadas (por invitación, con clave) o redes públicas que cualquiera con Coadd puede encontrar.</p>
+<h3>Lo más importante</h3>
 <ul>
-<li><b>Tus conversaciones</b> con el modelo y con la recepcionista se guardan <b>solo en tu PC</b>, en la carpeta de datos de Coadd (<code>%LOCALAPPDATA%\Coadd</code>). Podés borrarlas todas desde la página de la app.</li>
-<li><b>No hay cuentas, ni publicidad, ni telemetría.</b> Coadd no nos manda estadísticas de uso, ni errores, ni nada que te identifique. Fastersing no opera servidores que reciban tus mensajes.</li>
-<li>La recepcionista (el asistente que explica cómo funciona Coadd) corre <b>en tu propia PC, sin internet</b>.</li>
+<li><strong>Tus conversaciones quedan solo en tu PC</strong> (<code>%LOCALAPPDATA%\Coadd</code>). No hay cuentas, publicidad ni telemetría.</li>
+<li><strong>En una red pública, la app nunca manda tu texto:</strong> tu PC lo convierte en números, calcula el primer y el último paso del modelo y elige cada palabra. Las otras PC reciben solo números intermedios, de los que <strong>se puede reconstruir el texto de forma aproximada</strong>. No escribas en una red lo que no le contarías a quienes la integran.</li>
+<li>En una red privada, si usás el modo texto, la PC que recibe tu pedido lo ve completo.</li>
 </ul>
-
+<h3>Qué guarda Coadd en tu PC</h3>
+<p>Conversaciones, tu identidad de red (una clave generada en tu PC, sin nombre ni correo), las partes del modelo que bajaste, tus ajustes y registros técnicos (no incluyen el texto de los pedidos). Si sos anfitrión de una red pública, además: miembros admitidos y bloqueados, cuánto aportó cada uno y un registro de qué PC calculó cada parte de cada respuesta y el resultado de cada control. Ese registro no tiene texto: el resumen por miembro se guarda 30 días, el detalle ocupa como mucho unos 20 MB y lo más viejo se reemplaza solo, y todo se puede borrar en Ajustes.</p>
 <h3>Qué sale de tu PC</h3>
-<p>Coadd solo se comunica por internet para lo que vos pedís:</p>
 <ol>
-<li><b>Participar en una red de equipos.</b> Al unirte a una red o crear una, tu PC se conecta con las otras PC de esa red (directamente o a través de un relay). Lo que viaja entre PC va <b>cifrado</b>. <b>Relay compartido de Coadd:</b> por defecto, para que nadie abra puertos en su router, las PC se encuentran a través de un relay compartido que corre el proyecto (servidor en Hetzner, <code>2.29.186.152</code>). Ese relay <b>ve las direcciones IP</b> de las PC que lo usan y <b>el tamaño y el momento del tráfico cifrado</b>; <b>no puede leer el contenido</b> y no guarda conversaciones. Cada red sigue protegida por su clave: una PC que no la tiene no puede pedir nada a la red aunque pase por el mismo relay. Quien crea una red puede usar su propio relay como opción avanzada.</li>
-<li><b>Descargar un modelo.</b> Los modelos se bajan desde el sitio de origen del modelo (por ejemplo Hugging Face). Ese sitio ve tu dirección IP, como en cualquier descarga.</li>
-<li><b>Crear una red.</b> Con el relay compartido (lo normal) Coadd no consulta tu IP pública. Solo si elegís usar tu propio relay sin indicar su dirección, Coadd consulta <code>api.ipify.org</code> para saber tu IP pública, y ese servicio ve tu IP.</li>
-<li><b>Avisos de actualización y lista de relays:</b> Coadd baja de vez en cuando un archivo firmado (<code>coadd-remoto.json</code>, en <code>highonrolls.github.io</code>) con la versión nueva, el catálogo de modelos y la lista de relays compartidos. Ese sitio ve tu dirección IP, como en cualquier descarga. Se puede apagar escribiendo una dirección vacía en Ajustes.</li>
-<li><b>Juego opcional (Freedoom):</b> si elegís jugarlo, se descarga desde GitHub.</li>
+<li><strong>Red de equipos.</strong> El tráfico entre PC va cifrado. Por defecto pasa por el relay compartido del proyecto (servidor en Hetzner, <code>2.29.186.152</code>), que ve direcciones IP, tamaño y momento del tráfico, pero no el contenido, y no guarda IPs en sus registros. Cuando dos PC logran conectarse directo, <strong>cada una ve la IP de la otra</strong>.</li>
+<li><strong>Directorio de redes públicas</strong> (mismo servidor). Solo si publicás una red: el identificador de tu PC en la red, el nombre, país y ciudad si los ponés, el modelo (nombre, cuantización, tamaño, contexto, código de control y enlace a su ficha), la velocidad medida, nodos, plazas y versión. No se publica tu IP. La ficha la ve cualquier usuario de Coadd y se borra sola 90 segundos después de que dejás de publicarla. Cuando buscás redes, el servidor ve tu IP como en cualquier consulta.</li>
+<li><strong>Entrar a una red pública.</strong> El anfitrión ve el identificador de tu PC y tu demora, y puede aceptarte, rechazarte o expulsarte.</li>
+<li><strong>Controles de calidad.</strong> El anfitrión recalcula al azar partes del trabajo de otras PC para detectar equipos rotos o que no calculan; no detecta a un equipo que altere la respuesta con sutileza. Con modelos grandes, si al anfitrión no le alcanza la memoria, la app muestra «sin verificar» en esos nodos y la red funciona igual.</li>
+<li><strong>Decodificación especulativa.</strong> Un modelo chico propone varias palabras y el grande las confirma de una vez. En modo privado corre en tu PC y solo agrega más números intermedios por paso. Con modelos grandes la respuesta es equivalente, pero puede cambiar alguna palabra cuando dos opciones están casi empatadas.</li>
+<li><strong>Otras descargas.</strong> Modelos desde su sitio de origen (por ejemplo Hugging Face), el archivo firmado de avisos <code>coadd-remoto.json</code> (se puede apagar en Ajustes) y el juego opcional desde GitHub: esos sitios ven tu IP, como en cualquier descarga.</li>
 </ol>
-
-<h3>Lo que tenés que saber sobre el texto que escribís en una red</h3>
-<p>Un modelo grande se corta en bloques de capas y cada PC de la red guarda uno. <b>Tu texto entra por la primera PC</b>; las demás reciben números intermedios, y de esos números se puede reconstruir parte del texto. <b>No escribas en una red lo que no le contarías a quienes la integran.</b> Las conversaciones que no usan una red (la charla con la recepcionista) no salen de tu PC.</p>
-
-<h3>Lo que Coadd usa de tu equipo</h3>
-<p>Usa CPU, memoria y red <b>solo mientras aportás</b> a una red, y solo para correr el modelo que elegiste compartir. Podés fijar un tope de memoria y dejar de aportar cuando quieras. <b>Coadd no mina criptomonedas</b> ni usa tu equipo para ninguna otra cosa.</p>
-
+<h3>Qué usa de tu equipo</h3>
+<p>CPU, memoria y red solo mientras aportás, con el tope que elijas. Coadd no mina criptomonedas.</p>
+<h3>Contenido de otros usuarios y de la IA</h3>
+<p>Los nombres de las redes los escriben sus anfitriones y las respuestas las genera un modelo de IA, que puede equivocarse o producir contenido inapropiado. Podés denunciar una red o una respuesta con el botón «Denunciar»: se abre tu programa de correo con un mensaje armado y vos decidís si lo mandás. Revisamos las denuncias y podemos quitar redes del directorio. Normas: <a href="normas.html">normas.html</a>.</p>
 <h3>Tus derechos</h3>
-<p>Como los datos quedan en tu PC, los controlás vos: podés borrar las conversaciones desde la app o desinstalar Coadd (se borra el paquete; la carpeta <code>%LOCALAPPDATA%\Coadd</code> se puede eliminar a mano).</p>
-
+<p>Lo que está en tu PC lo controlás vos: borrar conversaciones y registros desde la app, desinstalar y borrar la carpeta de datos. Lo del directorio se borra solo al dejar de publicar; también podés pedir acceso o baja por correo. Base legal del directorio: tu decisión de publicar la red.</p>
 <h3>Menores</h3>
-<p>Coadd no está dirigido a menores de 13 años y no recolecta datos de nadie.</p>
-
+<p>Coadd no está dirigido a menores de 16 años.</p>
 <h3>Cambios</h3>
-<p>Si esta política cambia, se publica acá con una nueva fecha.</p>
-
-<h2 id="en" lang="en">Privacy policy</h2>
-<p><b>Coadd</b> is a Windows program that pools ordinary computers to run an AI model together. It is published by <b>Fastersing</b>.</p>
-
-<h3>What data Coadd holds and where it stays</h3>
+<p>Se publican acá con fecha nueva y se avisan en la app.</p>
+<h2 id="en">Privacy Policy</h2>
+<p>Published by: <strong>Fastersing</strong> · Contact: coadd.fastersing@gmail.com</p>
+<p><strong>Coadd</strong> is a Windows program that pools ordinary computers to run an AI model that doesn't fit in any one of them. You can use private networks (by invitation, with a key) or public networks that anyone with Coadd can find.</p>
+<h3>The key points</h3>
 <ul>
-<li><b>Your conversations</b> with the model and with the receptionist are stored <b>only on your PC</b>, in Coadd's data folder (<code>%LOCALAPPDATA%\Coadd</code>). You can delete them all from the app's page.</li>
-<li><b>No accounts, no ads, no telemetry.</b> Coadd does not send us usage statistics, error reports, or anything that identifies you. Fastersing runs no servers that receive your messages.</li>
-<li>The receptionist (the assistant that explains how Coadd works) runs <b>on your own PC, offline</b>.</li>
+<li><strong>Your conversations stay only on your PC</strong> (<code>%LOCALAPPDATA%\Coadd</code>). No accounts, ads or telemetry.</li>
+<li><strong>In a public network, the app never sends your text:</strong> your PC turns it into numbers, runs the model's first and last steps and picks each word. The other PCs receive only intermediate numbers, <strong>from which the text can be approximately reconstructed</strong>. Don't type into a network anything you wouldn't tell the people in it.</li>
+<li>In a private network, if you use text mode, the PC that receives your request sees it in full.</li>
 </ul>
-
+<h3>What Coadd stores on your PC</h3>
+<p>Conversations, your network identity (a key generated on your PC, with no name or email), the model parts you downloaded, your settings and technical logs (they don't include request text). If you host a public network, also: admitted and blocked members, how much each one contributed, and a log of which PC computed each part of each answer and the result of each check. That log contains no text: the per-member summary is kept for 30 days, the detail takes at most about 20 MB and the oldest part is overwritten automatically, and all of it can be deleted in Settings.</p>
 <h3>What leaves your PC</h3>
-<p>Coadd only uses the internet for what you ask it to do:</p>
 <ol>
-<li><b>Taking part in a network of computers.</b> When you join or create a network, your PC connects to the other PCs in it (directly or through a relay). Traffic between PCs is <b>encrypted</b>. <b>Coadd shared relay:</b> by default, so nobody has to open ports on their router, PCs find each other through a shared relay run by the project (a Hetzner server, <code>2.29.186.152</code>). That relay <b>sees the IP addresses</b> of the PCs that use it and <b>the size and timing of the encrypted traffic</b>; it <b>cannot read the content</b> and stores no conversations. Each network is still protected by its key: a PC without the key cannot request anything from the network even through the same relay. Whoever creates a network can use their own relay as an advanced option.</li>
-<li><b>Downloading a model.</b> Models are downloaded from the model's source site (for example Hugging Face). That site sees your IP address, as with any download.</li>
-<li><b>Creating a network.</b> With the shared relay (the normal case) Coadd does not look up your public IP. Only if you choose to use your own relay without giving its address does Coadd query <code>api.ipify.org</code>, and that service sees your IP.</li>
-<li><b>Update notices and relay list:</b> from time to time Coadd downloads a signed file (<code>coadd-remoto.json</code>, from <code>highonrolls.github.io</code>) with the new version, the model catalog and the list of shared relays. That site sees your IP address, as with any download. You can turn it off by entering an empty address in Settings.</li>
-<li><b>Optional game (Freedoom):</b> if you choose to play it, it is downloaded from GitHub.</li>
+<li><strong>Network of computers.</strong> Traffic between PCs is encrypted. By default it goes through the project's shared relay (a Hetzner server, <code>2.29.186.152</code>), which sees IP addresses and the size and timing of traffic, but not its content, and does not store IP addresses in its logs. When two PCs manage to connect directly, <strong>each one sees the other's IP address</strong>.</li>
+<li><strong>Public network directory</strong> (same server). Only if you publish a network: your PC's network identifier, the name, country and city if you add them, the model (name, quantization, size, context, checksum and link to its page), measured speed, nodes, slots and version. Your IP is not published. Any Coadd user can see the listing, and it disappears 90 seconds after you stop publishing. When you search for networks, the server sees your IP, as with any request.</li>
+<li><strong>Joining a public network.</strong> The host sees your PC's identifier and your latency, and can accept, reject or remove you.</li>
+<li><strong>Quality checks.</strong> The host randomly recomputes parts of other PCs' work to catch broken or idle machines; it does not catch a machine that subtly alters the answer. With large models, if the host lacks free memory, the app shows "not verified" on those nodes and the network keeps working.</li>
+<li><strong>Speculative decoding.</strong> A small model proposes several words and the large one confirms them at once. In private mode it runs on your PC and only adds more intermediate numbers per step. With large models the answer is equivalent, but a word may change when two options are almost tied.</li>
+<li><strong>Other downloads.</strong> Models from their source site (for example Hugging Face), the signed notice file <code>coadd-remoto.json</code> (can be turned off in Settings) and the optional game from GitHub: those sites see your IP, as with any download.</li>
 </ol>
-
-<h3>What you should know about text you type into a network</h3>
-<p>A large model is split into blocks of layers and each PC in the network holds one. <b>Your text enters through the first PC</b>; the others receive intermediate numbers, and part of the text can be reconstructed from those numbers. <b>Don't type into a network anything you wouldn't tell the people running it.</b> Conversations that don't use a network (the chat with the receptionist) never leave your PC.</p>
-
-<h3>What Coadd uses from your computer</h3>
-<p>It uses CPU, memory and network <b>only while you are contributing</b> to a network, and only to run the model you chose to share. You can set a memory cap and stop contributing at any time. <b>Coadd does not mine cryptocurrency</b> and does not use your computer for anything else.</p>
-
+<h3>What it uses from your computer</h3>
+<p>CPU, memory and network only while you contribute, up to the limit you set. Coadd does not mine cryptocurrency.</p>
+<h3>Content from other users and from the AI</h3>
+<p>Network names are written by their hosts, and answers are generated by an AI model that can be wrong or produce inappropriate content. You can report a network or an answer with the "Report" button: your email program opens with a prepared message, and you decide whether to send it. We review reports and may remove networks from the directory. Rules: <a href="normas.html">normas.html</a>.</p>
 <h3>Your rights</h3>
-<p>Because the data stays on your PC, you control it: delete conversations from the app or uninstall Coadd (the package is removed; the <code>%LOCALAPPDATA%\Coadd</code> folder can be deleted by hand).</p>
-
+<p>You control what is on your PC: delete conversations and logs from the app, uninstall, and delete the data folder. Directory data disappears when you stop publishing; you can also request access or removal by email. Legal basis for the directory: your choice to publish the network.</p>
 <h3>Children</h3>
-<p>Coadd is not directed at children under 13 and collects no one's data.</p>
-
+<p>Coadd is not directed at children under 16.</p>
 <h3>Changes</h3>
-<p>If this policy changes, the new version is published here with a new date.</p>
-
-<hr>
+<p>Published here with a new date and announced in the app.</p>
+<hr />
 <p>Contacto / Contact: <a href="mailto:coadd.fastersing@gmail.com">coadd.fastersing@gmail.com</a></p>
 </body>
 </html>
