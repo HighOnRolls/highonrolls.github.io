@@ -1,8 +1,31 @@
 {
   "actualizar": false,
-  "catalogo": [],
-  "emitido": 1797245668,
-  "firma": "mOEgvgEN6FzzoeKntW1PsOKlZs76GPYC39LHIWCNoTaxzSeTWR5jNOTPvceHYMdmuS3pLO/dmIyWBIBq4LEIBg==",
+  "catalogo": [
+    {
+      "bytes": 18556685824,
+      "id": "qwen3-30b-a3b",
+      "licencia": "Apache-2.0",
+      "nombre": "Qwen3-30B-A3B Q4_K_M",
+      "nota": "recomendado",
+      "pcs_16gb": "2",
+      "sha256": "0d003f6662faee786ed5da3e31b29c978de5ae5d275c8794c606a7f3c01aa8f5",
+      "toks_estimado": "5-7",
+      "url": "https://huggingface.co/Qwen/Qwen3-30B-A3B-GGUF/resolve/main/Qwen3-30B-A3B-Q4_K_M.gguf"
+    },
+    {
+      "bytes": 639446688,
+      "id": "qwen3-0.6b",
+      "licencia": "Apache-2.0",
+      "nombre": "Qwen3-0.6B Q8_0 (prueba)",
+      "nota": "modelo de prueba: entra en una sola PC y responde mal; sirve para probar Coadd",
+      "pcs_16gb": "1",
+      "sha256": "9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031",
+      "toks_estimado": "20-30",
+      "url": "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/resolve/main/Qwen3-0.6B-Q8_0.gguf"
+    }
+  ],
+  "emitido": 1797793211,
+  "firma": "zEy8LQcKBA/RxcqI+ZaLkE/kvgmQHhlw5ciifJaVQam5hEJkxFiI2O0N388Ih9D7JVSEKo5OEBIr3wd2M/JoDA==",
   "notas": "Primera version publica de Coadd.",
   "relays": [
     "/ip4/2.29.186.152/tcp/4001/p2p/12D3KooWD5dLnotw5yvVUSNgsBQ6kkDmdcbrudEiiJ3ziE2LBrpW"
