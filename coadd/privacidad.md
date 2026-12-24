@@ -1,6 +1,6 @@
 # Coadd
 
-Última actualización / Last updated: 2026-12-20 · Versión / Version 0.2
+Última actualización / Last updated: 2026-12-24 · Versión / Version 0.2
 
 [Español](#es) · [English](#en) · [Normas / Rules](normas.html)
 
@@ -13,7 +13,7 @@ Publica: **Fastersing** · Contacto: coadd.fastersing@gmail.com
 ### Lo más importante
 
 - **Tus conversaciones quedan solo en tu PC** (`%LOCALAPPDATA%\Coadd`). No hay cuentas, publicidad ni telemetría.
-- **En una red pública, la app nunca manda tu texto:** tu PC lo convierte en números, calcula el primer y el último paso del modelo y elige cada palabra. Las otras PC reciben solo números intermedios, de los que **se puede reconstruir el texto de forma aproximada**. No escribas en una red lo que no le contarías a quienes la integran.
+- **En una red pública, la app nunca manda tu texto:** tu PC lo convierte en números, calcula el primer y el último paso del modelo y elige cada palabra. Las otras PC reciben solo números intermedios, de los que **alguien con conocimientos técnicos puede reconstruir tu texto casi por completo**. No escribas en una red lo que no le contarías a quienes la integran.
 - En una red privada, si usás el modo texto, la PC que recibe tu pedido lo ve completo.
 
 ### Qué guarda Coadd en tu PC
@@ -58,7 +58,7 @@ Published by: **Fastersing** · Contact: coadd.fastersing@gmail.com
 ### The key points
 
 - **Your conversations stay only on your PC** (`%LOCALAPPDATA%\Coadd`). No accounts, ads or telemetry.
-- **In a public network, the app never sends your text:** your PC turns it into numbers, runs the model's first and last steps and picks each word. The other PCs receive only intermediate numbers, **from which the text can be approximately reconstructed**. Don't type into a network anything you wouldn't tell the people in it.
+- **In a public network, the app never sends your text:** your PC turns it into numbers, runs the model's first and last steps and picks each word. The other PCs receive only intermediate numbers, **from which someone with technical knowledge can reconstruct your text almost completely**. Don't type into a network anything you wouldn't tell the people in it.
 - In a private network, if you use text mode, the PC that receives your request sees it in full.
 
 ### What Coadd stores on your PC
